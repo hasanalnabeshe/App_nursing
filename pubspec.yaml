@@ -1,0 +1,60 @@
+name: nursing_hub
+description: >
+  NursingHub - the largest digital community for nursing students.
+  A Flutter + Supabase social learning platform for Q&A, study material
+  sharing, messaging and networking between nursing students worldwide.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Backend
+  supabase_flutter: ^2.5.6
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Routing
+  go_router: ^14.2.0
+
+  # UI / UX
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  timeago: ^3.7.0
+
+  # Forms & validation
+  email_validator: ^3.0.0
+
+  # Media
+  image_picker: ^1.1.2
+  file_picker: ^8.0.6
+
+  # Auth
+  google_sign_in: ^6.2.1
+
+  # Utilities
+  intl: any
+  shared_preferences: ^2.2.3
+  flutter_dotenv: ^5.1.0
+  uuid: ^4.4.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - .env
